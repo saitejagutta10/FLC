@@ -48,7 +48,7 @@ public class Booking {
     public boolean isCancelled() {
         return status == BookingStatus.CANCELLED;
     }
-
+// This is for isCancelled 
     public boolean isAttended() {
         return status == BookingStatus.ATTENDED;
     }
